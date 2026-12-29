@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Rconic — Game server admin app for Android</title>
-<meta name="description" content="Rconic is an Android app for running Source game servers from your phone: live status, an RCON console, map changes, kicks and bans, and alerts when your server goes down or players come and go.">
+<meta name="description" content="Rconic is an Android app for running Garry's Mod, Counter-Strike: Source, Team Fortress 2 and Palworld servers from your phone, and keeping an eye on Valheim: live status, an RCON console, kicks and bans, and alerts when your server goes down.">
 <meta property="og:title" content="Rconic — Game server admin app for Android">
-<meta property="og:description" content="Run your Garry's Mod, Counter-Strike or Team Fortress 2 server from your phone.">
+<meta property="og:description" content="Run your Garry's Mod, Counter-Strike: Source, TF2 or Palworld server from your phone, and keep an eye on Valheim.">
 <meta property="og:image" content="https://rconic.gibbons.tech/img/og.jpg">
 <meta property="og:url" content="https://rconic.gibbons.tech/">
 <meta property="og:type" content="website">
@@ -41,7 +41,7 @@
     position: relative; width: 330px; padding: 11px; border-radius: 50px;
     background: #05070a; box-shadow: 0 0 0 2px #2b323c, 0 40px 90px rgba(0,0,0,.6);
   }
-  .phone img { width: 100%; height: auto; aspect-ratio: 9 / 20; border-radius: 40px; background: #0D1117; }
+  .phone img { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 40px; background: #0D1117; }
 
   /* Hero */
   .hero { display: grid; grid-template-columns: 1fr auto; gap: 80px; align-items: center; padding: 48px 24px 96px; }
@@ -53,7 +53,7 @@
   .meta { color: var(--dim); font-size: 15px; margin-top: 14px; }
   .hero-art { position: relative; padding-left: 40px; }
   .notif {
-    position: absolute; top: 400px; left: -60px; width: 320px; z-index: 2;
+    position: absolute; top: 455px; left: -60px; width: 320px; z-index: 2;
     display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 20px;
     background: rgba(36, 43, 53, .94); backdrop-filter: blur(10px); box-shadow: 0 18px 40px rgba(0,0,0,.55);
     font-size: 15px; line-height: 1.4;
@@ -128,7 +128,7 @@
     <div>
       <span class="pill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.48l1.84-3.18a.38.38 0 0 0-.66-.38l-1.86 3.22a11.4 11.4 0 0 0-9.84 0L5.22 5.92a.38.38 0 0 0-.66.38L6.4 9.48A10.8 10.8 0 0 0 1 18h22a10.8 10.8 0 0 0-5.4-8.52zM7 15.25a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5zm10 0a1.25 1.25 0 1 1 0-2.5 1.25 1.25 0 0 1 0 2.5z"/></svg>App for Android</span>
       <h1>Run your game server from your phone.</h1>
-      <p>See who's playing, run RCON commands, and get a notification the moment your server goes down. For Garry's Mod, Counter-Strike, Team Fortress 2 and other Source games.</p>
+      <p>See who's playing, run admin commands, and get a notification when your server goes down. For Garry's Mod, Counter-Strike: Source, Team Fortress 2 and other Source games, plus Palworld and Valheim.</p>
       <a class="badge" href="https://play.google.com/store/apps/details?id=com.rconic.app&amp;referrer=utm_source%3Drconic_site%26utm_medium%3Dweb"><img src="img/google-play-badge.png" alt="Get it on Google Play"></a>
       <div class="meta">Free · Android 7.0 or newer · No account needed</div>
     </div>
@@ -137,7 +137,7 @@
         <img src="img/icon-192.png" alt="">
         <div><small>Rconic · now</small><b>Sandbox EU</b>combine_99 disconnected</div>
       </div>
-      <div class="phone"><img src="img/01-servers.webp" width="1080" height="2400" alt="Rconic's server list on a phone: three servers with their status, players, ping and map"></div>
+      <div class="phone"><img src="img/servers.webp" width="1080" height="1920" alt="Rconic's server list on a phone: five servers, one of them offline, with their player counts and ping"></div>
     </div>
   </div>
 
@@ -145,19 +145,37 @@
     <section class="feature">
       <div class="copy">
         <h2>A full RCON console in your pocket</h2>
-        <p>Do the admin work you'd normally need a PC for.</p>
+        <p>For Garry's Mod, Counter-Strike: Source, TF2 and other Source servers.</p>
         <ul><li>Run any command and see the reply</li><li>One-tap quick commands like status and users</li><li>Broadcast a message to everyone on the server</li></ul>
       </div>
-      <div class="phone"><img src="img/03-console.webp" width="1080" height="2400" alt="The RCON admin console showing a status command's output" loading="lazy"></div>
+      <div class="phone"><img src="img/console.webp" width="1080" height="1920" alt="The RCON admin console showing a status command's output" loading="lazy"></div>
     </section>
 
     <section class="feature">
       <div class="copy">
         <h2>Change maps and manage players</h2>
-        <p>The everyday jobs, a couple of taps each, with a confirmation before anything runs.</p>
+        <p>The everyday jobs on a Source server, a couple of taps each. Rconic asks you to confirm before it changes the map or removes someone.</p>
         <ul><li>Search and switch to any map on the server</li><li>Kick or ban a player from the list</li><li>Review and lift bans</li></ul>
       </div>
-      <div class="phone"><img src="img/04-maps.webp" width="1080" height="2400" alt="The map list for a server, with the current map marked" loading="lazy"></div>
+      <div class="phone"><img src="img/maps.webp" width="1080" height="1920" alt="The map list for a server, with the current map marked" loading="lazy"></div>
+    </section>
+
+    <section class="feature">
+      <div class="copy">
+        <h2>Look after your Palworld server</h2>
+        <p>Connects through the server's own REST API, so there's nothing extra to install on it.</p>
+        <ul><li>See who's on and their levels, plus the in-game day and server FPS</li><li>Send announcements, save the world, or shut down with a 60-second warning</li><li>Kick and ban players, and search your world settings</li></ul>
+      </div>
+      <div class="phone"><img src="img/palworld-admin.webp" width="1080" height="1920" alt="The Palworld admin tab with an announcement box, Save world and Shutdown buttons" loading="lazy"></div>
+    </section>
+
+    <section class="feature">
+      <div class="copy">
+        <h2>Check on your Valheim server</h2>
+        <p>See whether it's up and how many people are on before you start the game. No password needed.</p>
+        <ul><li>Online status and player count</li><li>Game version and world modifiers</li><li>Monitoring only, because Valheim servers don't offer remote admin or share player names</li></ul>
+      </div>
+      <div class="phone"><img src="img/valheim.webp" width="1080" height="1920" alt="A Valheim server with four players online, its game version, world modifiers and population chart" loading="lazy"></div>
     </section>
 
     <section class="feature">
@@ -165,19 +183,19 @@
         <span class="pro">PRO</span>
         <h2>Know before your players tell you</h2>
         <p>Rconic keeps an eye on your servers in the background and notifies you when something changes.</p>
-        <ul><li>Alerts when a server goes down or comes back</li><li>Alerts when players join or leave</li><li>A 24-hour population chart for each server</li></ul>
+        <ul><li>Alerts when a server goes down or comes back</li><li>Alerts when players join or leave (Source and Palworld)</li><li>A 24-hour population chart for each server</li></ul>
       </div>
-      <div class="phone"><img src="img/02-server.webp" width="1080" height="2400" alt="A server with Monitor alerts switched on and its population chart" loading="lazy"></div>
+      <div class="phone"><img src="img/garrysmod.webp" width="1080" height="1920" alt="A Garry's Mod server with Monitor alerts switched on and its population chart" loading="lazy"></div>
     </section>
 
     <section class="feature">
       <div class="copy">
         <span class="pro">PRO</span>
         <h2>Remember every player</h2>
-        <p>A history of everyone who's played on your servers, kept on your phone.</p>
-        <ul><li>When they were last seen and how many sessions they've played</li><li>Your own tags, like Friend, Regular or Watch</li><li>Private notes on anyone</li></ul>
+        <p>A history of the players Rconic has seen on your Source and Palworld servers, kept on your phone. On Palworld, that's Steam players only.</p>
+        <ul><li>When they were last seen and how many sessions Rconic has seen</li><li>Your own tags, like Friend, Regular or Watch</li><li>Private notes on anyone</li></ul>
       </div>
-      <div class="phone"><img src="img/05-people.webp" width="1080" height="2400" alt="Player history with tags" loading="lazy"></div>
+      <div class="phone"><img src="img/players.webp" width="1080" height="1920" alt="Player history with tags" loading="lazy"></div>
     </section>
   </div>
 
@@ -198,16 +216,16 @@
     <h2>Your data stays on your phone</h2>
     <div class="points">
       <div><b>No account, no ads</b><p>Install it and add a server. There's nothing to sign up for.</p></div>
-      <div><b>Passwords stay local</b><p>Your RCON passwords are stored on your phone and only sent to the server they belong to.</p></div>
-      <div><b>Only crash reports leave</b><p>Anonymous crash and performance reports, with sensitive values removed. <a href="https://gibbonsjohnm.github.io/rconic-privacy/">Privacy policy</a></p></div>
+      <div><b>Passwords stay local</b><p>Your RCON and Palworld admin passwords are stored on your phone and only sent to the server they belong to.</p></div>
+      <div><b>We only get crash reports</b><p>Anonymous crash and performance reports, with sensitive values removed. Player avatars load from Steam using the player's public Steam ID. <a href="https://gibbonsjohnm.github.io/rconic-privacy/">Privacy policy</a></p></div>
     </div>
   </div>
 
   <div class="wrap section">
     <h2>Questions</h2>
-    <details><summary>Does it work with my game?</summary><p>If your server answers Steam's server browser query and accepts Source RCON, it works. That includes Garry's Mod, Counter-Strike and Team Fortress 2. You can see a server's status without its password; the admin features need the RCON password.</p></details>
+    <details><summary>Does it work with my game?</summary><p><b>Source games:</b> if your server answers Steam's server browser query and accepts Source RCON, it works. That includes Garry's Mod, Counter-Strike: Source and Team Fortress 2. You can see a server's status without a password; the admin features need the RCON password.</p><p><b>Palworld:</b> yes. Turn on the server's REST API and add the server with its admin password.</p><p><b>Valheim:</b> yes, for monitoring. You don't need a password.</p></details>
     <details><summary>Is there an iPhone version?</summary><p>Not yet. Rconic is Android only for now.</p></details>
-    <details><summary>Is RCON safe over the internet?</summary><p>The RCON protocol itself isn't encrypted, whichever app or tool you use. Use a strong RCON password that you don't use anywhere else, and a VPN or trusted network when you can.</p></details>
+    <details><summary>Is RCON safe over the internet?</summary><p>The RCON protocol itself isn't encrypted, whichever app or tool you use. Palworld's REST API isn't either, unless you set up HTTPS. Use a strong password that you don't use anywhere else, and a VPN or trusted network when you can.</p></details>
     <details><summary>Do alerts drain my battery?</summary><p>Monitoring only runs for the servers you turn it on for, checks at the interval you pick (30 seconds to 5 minutes), and stops when you turn it off.</p></details>
     <details><summary>How do I get help?</summary><p>Email <a href="mailto:gibbonsjohnm@gmail.com">gibbonsjohnm@gmail.com</a>. Bug reports and ideas are welcome.</p></details>
   </div>
@@ -216,7 +234,7 @@
 <footer>
   <div class="wrap">
     <div><a href="/guides/">Guides</a><a href="https://gibbonsjohnm.github.io/rconic-privacy/">Privacy</a><a href="https://gibbonsjohnm.github.io/rconic-privacy/delete-data/">Delete your data</a><a href="mailto:gibbonsjohnm@gmail.com">Contact</a></div>
-    <div>© 2026 Rconic · Google Play is a trademark of Google LLC.</div>
+    <div>© 2026 Rconic · Not affiliated with the makers of these games · Google Play is a trademark of Google LLC.</div>
   </div>
 </footer>
 
