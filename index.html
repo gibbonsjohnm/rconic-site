@@ -41,7 +41,7 @@
     position: relative; width: 330px; padding: 11px; border-radius: 50px;
     background: #05070a; box-shadow: 0 0 0 2px #2b323c, 0 40px 90px rgba(0,0,0,.6);
   }
-  .phone img { width: 100%; height: auto; aspect-ratio: 9 / 16; border-radius: 40px; background: #0D1117; }
+  .phone img { width: 100%; height: auto; aspect-ratio: 9 / 20; object-fit: cover; object-position: top; border-radius: 40px; background: #0D1117; }
 
   /* Hero */
   .hero { display: grid; grid-template-columns: 1fr auto; gap: 80px; align-items: center; padding: 48px 24px 96px; }
@@ -53,7 +53,7 @@
   .meta { color: var(--dim); font-size: 15px; margin-top: 14px; }
   .hero-art { position: relative; padding-left: 40px; }
   .notif {
-    position: absolute; top: 455px; left: -60px; width: 320px; z-index: 2;
+    position: absolute; top: 525px; left: -60px; width: 320px; z-index: 2;
     display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; border-radius: 20px;
     background: rgba(36, 43, 53, .94); backdrop-filter: blur(10px); box-shadow: 0 18px 40px rgba(0,0,0,.55);
     font-size: 15px; line-height: 1.4;
@@ -106,7 +106,7 @@
     .hero-art { justify-self: center; padding: 0; }
     .phone, .feature .phone { width: min(300px, 80vw); border-radius: 46px; }
     .phone img { border-radius: 36px; }
-    .notif { left: 50%; margin-left: -150px; width: 300px; top: 340px; }
+    .notif { left: 50%; margin-left: -150px; width: 300px; top: 470px; }
     .feature { padding: 48px 0; }
     .feature:nth-of-type(even) .copy { order: 0; }
     .feature h2 { font-size: 30px; }
@@ -137,7 +137,7 @@
         <img src="img/icon-192.png" alt="">
         <div><small>Rconic · now</small><b>Sandbox EU</b>combine_99 disconnected</div>
       </div>
-      <div class="phone"><img src="img/servers.webp" width="1080" height="1920" alt="Rconic's server list on a phone: five servers, one of them offline, with their player counts and ping"></div>
+      <div class="phone"><img src="img/servers.webp?v=2" width="1080" height="2400" alt="Rconic's server list on a phone: five servers, one of them offline, with their player counts and ping"></div>
     </div>
   </div>
 
@@ -148,7 +148,7 @@
         <p>For Garry's Mod, Counter-Strike: Source, TF2 and other Source servers.</p>
         <ul><li>Run any command and see the reply</li><li>One-tap quick commands like status and users</li><li>Broadcast a message to everyone on the server</li></ul>
       </div>
-      <div class="phone"><img src="img/console.webp" width="1080" height="1920" alt="The RCON admin console showing a status command's output" loading="lazy"></div>
+      <div class="phone"><img src="img/console.webp?v=2" width="1080" height="2400" alt="The RCON admin console showing a status command's output" loading="lazy"></div>
     </section>
 
     <section class="feature">
@@ -157,7 +157,7 @@
         <p>The everyday jobs on a Source server, a couple of taps each. Rconic asks you to confirm before it changes the map or removes someone.</p>
         <ul><li>Search and switch to any map on the server</li><li>Kick or ban a player from the list</li><li>Review and lift bans</li></ul>
       </div>
-      <div class="phone"><img src="img/maps.webp" width="1080" height="1920" alt="The map list for a server, with the current map marked" loading="lazy"></div>
+      <div class="phone"><img src="img/maps.webp?v=2" width="1080" height="2400" alt="The map list for a server, with the current map marked" loading="lazy"></div>
     </section>
 
     <section class="feature">
@@ -166,7 +166,7 @@
         <p>Connects through the server's own REST API, so there's nothing extra to install on it.</p>
         <ul><li>See who's on and their levels, plus the in-game day and server FPS</li><li>Send announcements, save the world, or shut down with a 60-second warning</li><li>Kick and ban players, and search your world settings</li></ul>
       </div>
-      <div class="phone"><img src="img/palworld-admin.webp" width="1080" height="1920" alt="The Palworld admin tab with an announcement box, Save world and Shutdown buttons" loading="lazy"></div>
+      <div class="phone"><img src="img/palworld-admin.webp?v=2" width="1080" height="2400" alt="The Palworld admin tab with an announcement box, Save world and Shutdown buttons" loading="lazy"></div>
     </section>
 
     <section class="feature">
@@ -175,7 +175,7 @@
         <p>See whether it's up and how many people are on before you start the game. No password needed.</p>
         <ul><li>Online status and player count</li><li>Game version and world modifiers</li><li>Monitoring only, because Valheim servers don't offer remote admin or share player names</li></ul>
       </div>
-      <div class="phone"><img src="img/valheim.webp" width="1080" height="1920" alt="A Valheim server with four players online, its game version, world modifiers and population chart" loading="lazy"></div>
+      <div class="phone"><img src="img/valheim.webp?v=2" width="1080" height="2400" alt="A Valheim server with four players online, its game version, world modifiers and population chart" loading="lazy"></div>
     </section>
 
     <section class="feature">
@@ -185,7 +185,7 @@
         <p>Rconic keeps an eye on your servers in the background and notifies you when something changes.</p>
         <ul><li>Alerts when a server goes down or comes back</li><li>Alerts when players join or leave (Source and Palworld)</li><li>A 24-hour population chart for each server</li></ul>
       </div>
-      <div class="phone"><img src="img/garrysmod.webp" width="1080" height="1920" alt="A Garry's Mod server with Monitor alerts switched on and its population chart" loading="lazy"></div>
+      <div class="phone"><img src="img/garrysmod.webp?v=2" width="1080" height="2400" alt="A Garry's Mod server with Monitor alerts switched on and its population chart" loading="lazy"></div>
     </section>
 
     <section class="feature">
@@ -195,7 +195,7 @@
         <p>A history of the players Rconic has seen on your Source and Palworld servers, kept on your phone. On Palworld, that's Steam players only.</p>
         <ul><li>When they were last seen and how many sessions Rconic has seen</li><li>Your own tags, like Friend, Regular or Watch</li><li>Private notes on anyone</li></ul>
       </div>
-      <div class="phone"><img src="img/players.webp" width="1080" height="1920" alt="Player history with tags" loading="lazy"></div>
+      <div class="phone"><img src="img/players.webp?v=2" width="1080" height="2400" alt="Player history with tags" loading="lazy"></div>
     </section>
   </div>
 
